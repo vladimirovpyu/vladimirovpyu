@@ -26,7 +26,10 @@
 ### 📚 Литература и репозитории
 
 * **Книги:** «Язык программирования Go» (Донован, Керниган), «IDDD» (Вернон), «Чистый код» (Мартин), «Рефакторинг» (Фаулер) и др.
-* **Репозитории:** [lgwt](https://github.com) (Learn Go with Tests), [ptal](https://github.com) (PHP-шаблонизатор TAL).
+* **Репозитории:**
+* [lgwt](https://github.com/vladimirovpyu/lgwt) (Learn Go with Tests),
+* [ptal](https://github.com/vladimirovpyu/ptal) (PHP-шаблонизатор TAL).
+* [goprojects](https://github.com/vladimirovpyu/goprojects) (Circuitbreaker)
 
 ---
 
