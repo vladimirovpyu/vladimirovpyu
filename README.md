@@ -23,9 +23,8 @@
 
 ---
 
-### 📚 Литература и репозитории
+### 📚 Репозитории
 
-* **Книги:** «Язык программирования Go» (Донован, Керниган), «IDDD» (Вернон), «Чистый код» (Мартин), «Рефакторинг» (Фаулер) и др.
 * **Репозитории:**
 * [symfony starter](https://github.com/vladimirovpyu/symfony-clean-ddd-starter) (Шаблон с DDD и чистой архитектурой)
 * [lgwt](https://github.com/vladimirovpyu/lgwt) (Learn Go with Tests),
